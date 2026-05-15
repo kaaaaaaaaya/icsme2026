@@ -1,0 +1,7 @@
+# Commands Log
+# Append one command block per execution.
+
+[timestamp] PENDING
+[purpose] PENDING
+[command] PENDING
+[result] PENDING

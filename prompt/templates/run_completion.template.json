@@ -1,0 +1,13 @@
+{
+  "repository": "PENDING",
+  "run_id": "PENDING",
+  "all_planned_steps_completed": false,
+  "final_validation_completed": false,
+  "final_validation_passed": false,
+  "required_artifacts_complete": false,
+  "unexpected_dependency_violations_open": false,
+  "remaining_target_dependencies": [],
+  "run_complete": false,
+  "completion_reason": "PENDING",
+  "last_updated_at": "PENDING"
+}

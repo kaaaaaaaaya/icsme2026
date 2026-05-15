@@ -1,0 +1,10 @@
+{
+  "step_id": "PENDING",
+  "target_dependency": "PENDING",
+  "repository": "PENDING",
+  "started_at": "PENDING",
+  "ended_at": "PENDING",
+  "completed": false,
+  "in_step_repair_count": 0,
+  "prompt_b_repair_count": 0
+}
